@@ -1,0 +1,28 @@
+{
+  "name": "hw-ra-hooks-context-useejsonfetch",
+  "description": "Домашнее задание к занятию «hooks, Context API» - useJsonFetch (Backend)",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Alex-EDG/HW_ra_hooks-context_useJsonFetch.git"
+  },
+  "author": "Alexey Neronov",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Alex-EDG/HW_ra_hooks-context_useJsonFetch/issues"
+  },
+  "homepage": "https://github.com/Alex-EDG/HW_ra_hooks-context_useJsonFetch#readme",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
